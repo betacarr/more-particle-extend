@@ -1,0 +1,9 @@
+{
+  "particles": [
+    {
+      "id": "soy:custom_particle",
+      "scale": 0.6,
+      "rotation": 360.0
+    }
+  ]
+}
